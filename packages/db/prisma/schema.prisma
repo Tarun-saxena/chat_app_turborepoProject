@@ -19,3 +19,8 @@ model User{
   password String
   email String @unique
 }
+
+model Room {
+  id        String @id @default(cuid())
+  roomId    String @unique
+}

@@ -1,6 +1,8 @@
+import "dotenv/config";
 import express from "express";
 import cors from "cors";
-
+import authRouter from "./routes/auth.js"
+import roomRouter from "./routes/room.js"
 const app = express();
 
 // Middleware
@@ -14,32 +16,9 @@ app.get("/", (req, res) => {
   });
 });
 
-//Signup
-app.post("/signup", (req, res) => {
-  console.log(req.body);
+app.use("/auth",authRouter);
+app.use("/room",roomRouter);
 
-  res.json({
-    
-    message: "Signup endpoint hit"
-  });
-});
-
-//Signin
-app.post("/signin", (req, res) => {
-  console.log(req.body);
-
-  res.json({
-  
-    message: "Signin endpoint hit"
-  });
-});
-
-app.post("/room",(req,res)=>{
-    const roomId = Math.random().toString(36).substring(2, 10);
-    res.json({
-        roomId:roomId
-    })
-})
 
 const PORT = 3001;
 
