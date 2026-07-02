@@ -34,8 +34,16 @@ app.post("/signin", (req, res) => {
   });
 });
 
+app.post("/room",(req,res)=>{
+    const roomId = Math.random().toString(36).substring(2, 10);
+    res.json({
+        roomId:roomId
+    })
+})
+
 const PORT = 3001;
 
 app.listen(PORT, () => {
   console.log(`HTTP Server running on http://localhost:${PORT}`);
 });
+
