@@ -4,21 +4,21 @@ A room-based realtime chat application built using Next.js, Node.js, WebSockets,
 
 ## Screenshots
 
-### Home Page
+### Authentication
 
-![Home](https://i.postimg.cc/tngcXqs4/Screenshot-2026-07-03-160802.png)
+![Authentication](https://i.postimg.cc/kGNPvD9K/Screenshot-2026-07-03-160802.png)
 
 ---
 
-### Authentication
+### Home Page
 
-![Authentication](https://i.postimg.cc/z3D6wj0n/Screenshot-2026-07-03-160816.png)
+![Home Page](https://i.postimg.cc/XN9Wb15D/Screenshot-2026-07-03-160816.png)
 
 ---
 
 ### Chat Room
 
-![Chat Room](https://i.postimg.cc/pyV4QZqf/Screenshot-2026-07-03-160913.png)
+![Chat Room](https://i.postimg.cc/3r2hTfGc/Screenshot-2026-07-03-160913.png)
 
 ## Features
 
