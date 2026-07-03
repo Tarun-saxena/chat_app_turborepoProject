@@ -2,6 +2,24 @@
 
 A room-based realtime chat application built using Next.js, Node.js, WebSockets, TypeScript, and Turborepo. Users can create a room or join an existing one using a room ID and exchange messages in real time.
 
+## Screenshots
+
+### Home Page
+
+![Home](https://i.postimg.cc/tngcXqs4/Screenshot-2026-07-03-160802.png)
+
+---
+
+### Authentication
+
+![Authentication](https://i.postimg.cc/z3D6wj0n/Screenshot-2026-07-03-160816.png)
+
+---
+
+### Chat Room
+
+![Chat Room](https://i.postimg.cc/pyV4QZqf/Screenshot-2026-07-03-160913.png)
+
 ## Features
 
 - Create a new chat room
