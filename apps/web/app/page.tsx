@@ -12,9 +12,13 @@ export default function Home() {
   async function createRoom() {
     try {
       setLoading(true);
+      const token=localStorage.getItem("token");
 
-      const response = await fetch("http://localhost:3001/room", {
+      const response = await fetch("http://localhost:3001/room/room", {
         method: "POST",
+        headers:{
+          authorization:`Bearer ${token}`,
+        }
       });
 
       const data = await response.json();
