@@ -16,6 +16,7 @@
     "@types/axios": "^0.9.36",
     "@types/tailwindcss": "^3.0.11",
     "axios": "^1.18.1",
+    "jwt-decode": "^4.0.0",
     "next": "16.2.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"

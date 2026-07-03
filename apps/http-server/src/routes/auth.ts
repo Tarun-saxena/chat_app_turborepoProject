@@ -74,6 +74,7 @@ router.post("/signup", async (req, res) => {
         const token = jwt.sign(
     {
         userId: user.id,
+        username:user.username
     },
     process.env.JWT_SECRET!
 );
@@ -136,7 +137,8 @@ router.post("/signin",async (req, res) => {
         }
 
         const token = jwt.sign({
-            userId:user.id
+            userId:user.id,
+            username:user.username
         },process.env.JWT_SECRET!);
 
         res.json({

@@ -87,7 +87,7 @@ export default function Signup() {
                         <button
                             type="button"
                             onClick={() => setShowPassword(!showPassword)}
-                            className="w-20 rounded-r-xl font-semibold bg-gray-600 text-white"
+                            className="w-20 rounded-r-xl font-semibold bg-gray-900 text-white"
                         >
                             {showPassword ? "Hide" : "Show"}
                         </button>

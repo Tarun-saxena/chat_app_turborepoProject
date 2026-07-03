@@ -1,10 +1,19 @@
 "use client";
 
-import { useState } from "react";
+import { useState,useEffect } from "react";
 import { useRouter } from "next/navigation";
 
 export default function Home() {
   const router = useRouter();
+
+  useEffect(() => {
+        const token = localStorage.getItem("token");
+
+        if (!token) {
+            router.replace("/signin");
+        }
+    }, []);
+
 
   const [roomId, setRoomId] = useState("");
   const [loading, setLoading] = useState(false);
